@@ -1,18 +1,18 @@
- AMU Cafeteria Management System
+# AMU Cafeteria Management System
 
-1. Project Overview
+## 1. Project Overview
 
 The **AMU Cafeteria Management System** is a web-based application designed to improve cafeteria operations at Arba Minch University. It aims to simplify student meal registration, daily menu management, meal eligibility verification, and meal-serving record management.
 
 The system is being developed as an academic software engineering group project.
 
-2. Problem Statement
+## 2. Problem Statement
 
 Managing cafeteria services manually can make it difficult to verify student eligibility, prevent repeated meal serving, manage menus, and maintain accurate meal records.
 
 This project aims to provide a centralized system that makes these processes more organized, reliable, and efficient.
 
-3. Project Objectives
+## 3. Project Objectives
 
 - Simplify cafeteria meal registration.
 - Provide students with access to meal information.
@@ -21,7 +21,7 @@ This project aims to provide a centralized system that makes these processes mor
 - Prevent students from receiving the same meal more than once during a meal period.
 - Maintain accurate records of meal transactions.
 
-4. Main Features
+## 4. Main Features
 
 The planned Version 1 features include:
 
@@ -38,7 +38,7 @@ The planned Version 1 features include:
 - Administrator access to meal records.
 - Semester and meal-period configuration.
 
-5. User Roles
+## 5. User Roles
 
 The system has three main user roles:
 
@@ -48,13 +48,13 @@ The system has three main user roles:
 | Ticket Checker | Scan student ID barcodes, verify eligibility, and approve meal serving. |
 | Student | Access student-related information and manage cafeteria meal registration. |
 
-6. Student Information Source
+## 6. Student Information Source
 
 The system uses student information provided or imported from the Student Management Information System (SMiS).
 
-Important: Version 1 does not include a direct connection or live integration with SMiS.
+**Important:** Version 1 does not include a direct connection or live integration with SMiS.
 
-7. Project Scope
+## 7. Project Scope
 
 Version 1 focuses on:
 
@@ -67,20 +67,20 @@ Version 1 focuses on:
 
 Features such as inventory management, stock management, and feedback management are outside the current Version 1 scope.
 
-8. Technology Stack
+## 8. Technology Stack
 
 The final technologies used for the frontend, backend, and database will be documented after confirmation by the development team.
 
-9. Project Documentation
+## 9. Project Documentation
 
 Project documentation and diagrams will be maintained in the repository as development progresses.
 
-10. Project Status
+## 10. Project Status
 
-Status:Under Development  
-Version:1.0  
-Institution:Arba Minch University  
-Project Type:Academic Group Project
+- **Status:** Under Development
+- **Version:** 1.0
+- **Institution:** Arba Minch University
+- **Project Type:** Academic Group Project
 
 ---
 
