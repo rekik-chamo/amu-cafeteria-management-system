@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f5f5;
+    color: #2f323c;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.topbar {
+    padding: 18px 24px;
+    background: #2f323c;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card {
+    max-width: 360px;
+    margin: 16px auto;
+    padding: 20px;
+    background: #ffffff;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 22px;
+}
+
+.meal {
+    padding: 16px 0;
+    border-top: 1px solid #e5e5e5;
+}
+
+h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+p {
+    margin: 0;
+    font-size: 16px;
+}

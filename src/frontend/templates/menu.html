@@ -1,0 +1,32 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Today’s menu | AMU Cafeteria</title>
+    <link rel="stylesheet" href="{% static 'css/menu.css' %}">
+</head>
+<body>
+    <header class="topbar">AMU Cafeteria</header>
+
+    <main class="card">
+        <h1>Today’s menu</h1>
+
+        <section class="meal">
+            <h2>Breakfast</h2>
+            <p>{{ breakfast|default:"Not posted yet" }}</p>
+        </section>
+
+        <section class="meal">
+            <h2>Lunch</h2>
+            <p>{{ lunch|default:"Not posted yet" }}</p>
+        </section>
+
+        <section class="meal">
+            <h2>Dinner</h2>
+            <p>{{ dinner|default:"Not posted yet" }}</p>
+        </section>
+    </main>
+</body>
+</html>
