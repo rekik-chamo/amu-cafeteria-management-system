@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafeteria registration | SMiS simulation</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="../static/css/registration.css">
+</head>
+<body>
+  <header class="sidebar">
+    <div class="top">
+      <span class="brand">SMiS</span>
+      <span class="badge">Simulation</span>
+    </div>
+    <nav>
+      <ul>
+        <li>Dashboard</li>
+        <li>Evaluations</li>
+        <li>Registration</li>
+        <li>Transfers</li>
+        <li>Placement</li>
+        <li>Clearances</li>
+        <li>Readmissions</li>
+        <li>Grades</li>
+        <li>Alumni</li>
+        <li class="active" aria-current="page">Cafeteria</li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Cafeteria registration</h1>
+      <p class="student">Software Engineering, 3rd year, 2026/27</p>
+
+      <form id="registration-form">
+        <label><input type="radio" name="type" value="Cafe" checked> Cafe</label>
+        <label><input type="radio" name="type" value="Non-cafe"> Non-cafe</label>
+        <button class="btn" type="submit">Save choice</button>
+      </form>
+
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+
+  <script src="js/registration.js"></script>
+</body>
+</html>
