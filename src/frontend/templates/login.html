@@ -1,0 +1,35 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Staff login | AMU Cafeteria</title>
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+    <header class="topbar">AMU Cafeteria</header>
+
+    <main class="card">
+        <h1>Staff login</h1>
+
+        {% if form.errors %}
+            <p class="error" role="alert">Wrong username or password. Try again.</p>
+        {% endif %}
+
+        <form method="post">
+            {% csrf_token %}
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" autocomplete="username" required autofocus>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" autocomplete="current-password" required>
+
+            <button type="submit">Log in</button>
+        </form>
+
+        <p class="hint">For cafeteria admins and ticket checkers.</p>
+    </main>
+</body>
+</html>
