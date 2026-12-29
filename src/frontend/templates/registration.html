@@ -3,47 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
- <title>Cafeteria registration | SMiS simulation</title>
+  <title>Cafeteria registration | SMiS simulation</title>
   <link rel="stylesheet" href="../static/css/base.css">
   <link rel="stylesheet" href="../static/css/registration.css">
 </head>
 <body>
-  <header class="sidebar">
-    <div class="top">
-      <span class="brand">SMiS</span>
-      <span class="badge">Simulation</span>
+  <div class="app-shell">
+    <aside class="sidebar" id="site-sidebar" aria-label="Main navigation">
+      <div class="sidebar-header">
+        <div class="brand-lockup">
+          <span class="logo-placeholder" aria-hidden="true">S</span>
+          <span class="brand">S M i S</span>
+        </div>
+        <span class="badge">Simulation</span>
+      </div>
+      <nav class="primary-nav" aria-label="Main menu">
+        <ul>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg><span>Dashboard</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Evaluations</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4z"/><path d="M8 3v4M16 3v4M4 9h16M8 13h3M8 16h6"/></svg><span>Registration</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h15M15 4l4 3-4 3M20 17H5m4-3-4 3 4 3"/></svg><span>Transfers</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5l8-2 8 2v15l-8-2z"/><path d="M12 3v15M8 8h1M15 8h1"/></svg><span>Placement</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Clearances</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 1-2.3-5.7L20 8"/><path d="M20 3v5h-5M12 7v5l3 2"/></svg><span>Readmissions</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h3M8 16h8"/></svg><span>Grades</span></button></li>
+          <li><button class="nav-item" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M16 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 5v1"/></svg><span>Alumni</span></button></li>
+          <li><button class="nav-item active" type="button" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4zM3 7h18l-2 3H5z"/><path d="M8 7c0-2 1-3 2-4M14 7c0-2 1-3 2-4M8 14h3v6"/></svg><span>Cafeteria</span></button></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <div class="page-shell">
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Hide navigation menu">
+          <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <span class="mobile-brand">S M i S</span>
+        <span class="mobile-badge badge">Simulation</span>
+        <span class="sample-id">NSR/0000/17</span>
+      </header>
+
+      <main class="content-area">
+        <section class="card" aria-labelledby="page-title">
+          <h1 id="page-title">Cafeteria registration</h1>
+          <p class="student">Software Engineering, 3rd year, 2026/27</p>
+          <form id="registration-form">
+            <fieldset>
+              <legend class="visually-hidden">Choose your cafeteria registration type</legend>
+              <label class="choice"><input type="radio" name="type" value="Cafe" checked><span>Cafe</span></label>
+              <label class="choice"><input type="radio" name="type" value="Non-cafe"><span>Non-cafe</span></label>
+            </fieldset>
+            <button class="btn" type="submit">Save choice</button>
+          </form>
+          <p id="message" class="confirmation" role="status" aria-live="polite"></p>
+        </section>
+      </main>
     </div>
-    <nav>
-      <ul>
-        <li>Dashboard</li>
-        <li>Evaluations</li>
-        <li>Registration</li>
-        <li>Transfers</li>
-        <li>Placement</li>
-        <li>Clearances</li>
-        <li>Readmissions</li>
-        <li>Grades</li>
-        <li>Alumni</li>
-        <li class="active" aria-current="page">Cafeteria</li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="card">
-      <h1>Cafeteria registration</h1>
-      <p class="student">Software Engineering, 3rd year, 2026/27</p>
-
-      <form id="registration-form">
-        <label><input type="radio" name="type" value="Cafe" checked> Cafe</label>
-        <label><input type="radio" name="type" value="Non-cafe"> Non-cafe</label>
-        <button class="btn" type="submit">Save choice</button>
-      </form>
-
-      <p id="message" role="status"></p>
-    </section>
-  </main>
-
-  <script src="js/registration.js"></script>
+  </div>
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+  <script src="../static/js/registration.js"></script>
 </body>
 </html>
