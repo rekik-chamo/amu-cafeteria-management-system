@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#174A37">
+    <title>Ticket checker | AMU Cafeteria</title>
+    <link rel="stylesheet" href="../static/css/checker.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#main-content">AMU Cafeteria</a>
+    </header>
+
+    <main class="checker" id="main-content">
+        <section class="page-heading" aria-labelledby="page-title">
+            <p class="eyebrow">Meal service</p>
+            <h1 id="page-title">Ticket checker</h1>
+            <p class="meal-label">Current meal: <strong>Lunch</strong></p>
+        </section>
+
+        <section class="check-panel" aria-labelledby="scan-heading">
+            <h2 id="scan-heading">Check a student ticket</h2>
+            <div class="camera-area" aria-label="Barcode camera scanner">
+                <div id="reader"></div>
+                <button class="pill-button camera-button" id="start-camera" type="button">Start camera</button>
+                <p id="camera-error" class="camera-error" role="alert" hidden></p>
+            </div>
+
+            <form id="student-check-form" novalidate>
+                <label for="student-id">Student ID number</label>
+                <div class="input-row">
+                    <input
+                        id="student-id"
+                        name="studentId"
+                        type="text"
+                        inputmode="text"
+                        autocomplete="off"
+                        autocapitalize="off"
+                        spellcheck="false"
+                        placeholder="Enter or scan ID"
+                        aria-describedby="id-help"
+                        autofocus
+                    >
+                    <button class="pill-button check-button" type="submit">Check student</button>
+                </div>
+                <p class="field-help" id="id-help">Scan a barcode or type the student ID, then press Enter.</p>
+            </form>
+        </section>
+
+    </main>
+
+    <dialog id="result-dialog" class="result-dialog" aria-labelledby="result-title">
+        <div id="result-region" class="result-region"></div>
+    </dialog>
+
+    <script src="https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js" defer></script>
+    <script src="../static/js/checker.js" defer></script>
+</body>
+</html>
