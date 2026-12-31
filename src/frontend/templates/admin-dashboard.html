@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0F3427">
+    <title>Dashboard | AMU Cafeteria</title>
+    <link rel="stylesheet" href="../static/css/admin.css">
+</head>
+<body>
+    <header class="topbar"><span>AMU Cafeteria</span><span class="admin-label">Administration</span></header>
+    <main class="admin-page">
+        <header class="page-heading"><p class="eyebrow">Cafeteria operations</p><h1>Admin console</h1><p>Manage meals, accounts and cafeteria records.</p></header>
+        <section class="view" aria-labelledby="dashboard-title">
+            <div class="section-heading"><div><p class="eyebrow">At a glance</p><h2 id="dashboard-title">Dashboard</h2></div><span id="dashboard-date" class="count-pill"></span></div>
+            <div class="dashboard-grid">
+                <article class="card dashboard-card meals-today"><p class="card-kicker">Meals served today</p><h3 id="meals-served-total">0</h3><div id="meals-served-list" class="metric-list"></div></article>
+                <article class="card dashboard-card"><p class="card-kicker">Cafe registrations</p><h3 id="registration-total">0</h3><p id="semester-caption" class="muted"></p></article>
+                <article class="card dashboard-card"><p class="card-kicker">Low-stock items</p><h3 id="low-stock-total">0</h3><div id="low-stock-list" class="low-stock-list"></div><p id="no-low-stock" class="muted" hidden>All tracked items are above their low-stock levels.</p></article>
+            </div>
+        </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Admin sections">
+        <a class="nav-button is-active" href="admin-dashboard.html" aria-current="page"><span class="nav-icon" aria-hidden="true">▦</span><span>Dashboard</span></a>
+        <a class="nav-button" href="admin-menu.html"><span class="nav-icon" aria-hidden="true">▤</span><span>Menu</span></a>
+        <a class="nav-button" href="admin-accounts.html"><span class="nav-icon" aria-hidden="true">♙</span><span>Accounts</span></a>
+        <a class="nav-button" href="admin-records.html"><span class="nav-icon" aria-hidden="true">⚙</span><span>Records &amp; Settings</span></a>
+    </nav>
+    <script src="../static/js/admin-data.js"></script>
+    <script src="../static/js/admin-dashboard.js"></script>
+</body>
+</html>

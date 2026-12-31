@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0F3427">
+    <title>Accounts | AMU Cafeteria</title>
+    <link rel="stylesheet" href="../static/css/admin.css">
+</head>
+<body>
+    <header class="topbar"><span>AMU Cafeteria</span><span class="admin-label">Administration</span></header>
+    <main class="admin-page">
+        <header class="page-heading"><p class="eyebrow">Cafeteria operations</p><h1>Admin console</h1><p>Manage meals, accounts and cafeteria records.</p></header>
+        <p id="page-message" class="page-message" role="status" aria-live="polite" hidden></p>
+        <section class="view" aria-labelledby="accounts-title">
+            <div class="section-heading"><div><p class="eyebrow">Access management</p><h2 id="accounts-title">Accounts</h2></div></div>
+            <div class="subtabs" role="tablist" aria-label="Account tools">
+                <button class="subtab is-active" id="account-add-tab" type="button" role="tab" aria-selected="true" aria-controls="account-add-panel">Add account</button>
+                <button class="subtab" id="account-edit-tab" type="button" role="tab" aria-selected="false" aria-controls="account-edit-panel" tabindex="-1">Edit account</button>
+            </div>
+            <div id="account-add-panel" class="tab-panel" role="tabpanel" aria-labelledby="account-add-tab">
+                <form id="add-account-form" class="card form-card" novalidate>
+                    <div class="field"><label for="new-username">Username</label><input id="new-username" name="username" type="text" autocomplete="off" maxlength="40" required></div>
+                    <div class="field"><label for="new-password">Password</label><input id="new-password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="password-hint"><small id="password-hint">Use at least 8 characters.</small></div>
+                    <div class="field"><label for="new-role">Role</label><select id="new-role" name="role" required><option value="checker">Checker</option><option value="storekeeper">Storekeeper</option><option value="admin">Admin</option></select></div>
+                    <div class="field"><label for="new-full-name">Full name <span class="conditional-hint">(required for checker and storekeeper)</span></label><input id="new-full-name" name="fullName" type="text" autocomplete="name" maxlength="100"></div>
+                    <div class="field"><label for="new-phone">Phone number <span class="conditional-hint">(required for checker and storekeeper)</span></label><input id="new-phone" name="phoneNumber" type="tel" autocomplete="tel" maxlength="30"></div>
+                    <p id="add-account-error" class="form-error" role="alert" aria-live="assertive"></p>
+                    <button class="button" type="submit">Create account</button>
+                </form>
+            </div>
+            <div id="account-edit-panel" class="tab-panel" role="tabpanel" aria-labelledby="account-edit-tab" hidden>
+                <div class="card section-card">
+                    <div class="field search-field"><label for="account-search">Search accounts</label><input id="account-search" type="search" placeholder="Search username, name, phone or role" autocomplete="off"></div>
+                    <div id="account-list" class="account-list" aria-live="polite"></div>
+                    <p id="no-accounts-found" class="muted empty-note" hidden>No accounts match your search.</p>
+                </div>
+                <form id="edit-account-form" class="card form-card edit-account-form" novalidate hidden>
+                    <div class="selected-account-heading"><div><p class="eyebrow">Selected account</p><h3 id="edit-account-title"></h3></div><button id="cancel-edit-account" class="text-button" type="button">Close</button></div>
+                    <input id="edit-user-id" name="userId" type="hidden">
+                    <div class="field"><label for="edit-username">Username</label><input id="edit-username" name="username" type="text" maxlength="40" required></div>
+                    <div class="field"><label for="edit-role">Role</label><select id="edit-role" name="role"><option value="checker">Checker</option><option value="storekeeper">Storekeeper</option><option value="admin">Admin</option></select></div>
+                    <div class="field"><label for="edit-full-name">Full name <span class="conditional-hint">(required for checker and storekeeper)</span></label><input id="edit-full-name" name="fullName" type="text" maxlength="100"></div>
+                    <div class="field"><label for="edit-phone">Phone number <span class="conditional-hint">(required for checker and storekeeper)</span></label><input id="edit-phone" name="phoneNumber" type="tel" maxlength="30"></div>
+                    <div class="field"><label for="edit-password">New password <span class="conditional-hint">(optional)</span></label><input id="edit-password" name="password" type="password" autocomplete="new-password" minlength="8" aria-describedby="edit-password-hint"><small id="edit-password-hint">Leave blank to keep the current password.</small></div>
+                    <p id="edit-account-error" class="form-error" role="alert" aria-live="assertive"></p>
+                    <div class="edit-actions"><button class="button" type="submit">Save account</button><button id="toggle-account-status" class="button button-secondary" type="button"></button></div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Admin sections">
+        <a class="nav-button" href="admin-dashboard.html"><span class="nav-icon" aria-hidden="true">▦</span><span>Dashboard</span></a>
+        <a class="nav-button" href="admin-menu.html"><span class="nav-icon" aria-hidden="true">▤</span><span>Menu</span></a>
+        <a class="nav-button is-active" href="admin-accounts.html" aria-current="page"><span class="nav-icon" aria-hidden="true">♙</span><span>Accounts</span></a>
+        <a class="nav-button" href="admin-records.html"><span class="nav-icon" aria-hidden="true">⚙</span><span>Records &amp; Settings</span></a>
+    </nav>
+    <script src="../static/js/admin-data.js"></script>
+    <script src="../static/js/admin-accounts.js"></script>
+</body>
+</html>
