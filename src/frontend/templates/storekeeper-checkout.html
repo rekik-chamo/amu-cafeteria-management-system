@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0F3427">
+    <title>Daily check-out | AMU Cafeteria</title>
+    <link rel="stylesheet" href="../static/css/storekeeper.css">
+</head>
+<body>
+    <header class="topbar"><span>AMU Cafeteria</span></header>
+    <main class="store-page">
+        <header class="page-heading"><p class="eyebrow">Stock room</p><h1>Store keeper</h1><p>Keep supplies moving and today’s stock up to date.</p></header>
+        <p id="page-message" class="page-message" role="status" aria-live="polite" hidden></p>
+        <section class="view" aria-labelledby="checkout-title">
+            <div class="section-heading"><div><p class="eyebrow">Record stock leaving</p><h2 id="checkout-title">Daily check-out</h2></div></div>
+            <form id="checkout-form" name="stockCheckout" class="card form-card" novalidate>
+                <div class="field"><label for="checkout-item">Item</label><select id="checkout-item" name="item" required aria-describedby="checkout-error"><option value="">Choose an item</option></select></div>
+                <p id="checkout-availability" class="availability" aria-live="polite"></p>
+                <div class="field"><label for="checkout-quantity">Quantity to check out</label><input id="checkout-quantity" name="quantity" type="number" min="0.01" step="0.01" inputmode="decimal" required aria-describedby="checkout-error"></div>
+                <p id="checkout-error" class="form-error" role="alert" aria-live="assertive"></p>
+                <button class="button" type="submit">Check out</button>
+            </form>
+            <div class="history-heading"><div><p class="eyebrow">Today</p><h3>Check-outs</h3></div><span id="checkout-count" class="count-pill"></span></div>
+            <div id="checkout-list" class="checkout-list" aria-live="polite"></div>
+            <p id="empty-checkouts" class="empty-state" hidden>No check-outs recorded today.</p>
+        </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Store keeper sections">
+        <a class="nav-button" href="storekeeper-items.html"><span class="nav-icon" aria-hidden="true">▤</span><span>Items</span></a>
+        <a class="nav-button" href="storekeeper-add.html"><span class="nav-icon" aria-hidden="true">＋</span><span>Add item</span></a>
+        <a class="nav-button is-active" href="storekeeper-checkout.html" aria-current="page"><span class="nav-icon" aria-hidden="true">↗</span><span>Daily check-out</span></a>
+    </nav>
+    <script src="../static/js/storekeeper-data.js"></script>
+    <script src="../static/js/storekeeper-checkout.js"></script>
+</body>
+</html>
