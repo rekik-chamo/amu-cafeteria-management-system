@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0F3427">
+    <title>Menu | AMU Cafeteria</title>
+    <link rel="stylesheet" href="../static/css/admin.css">
+</head>
+<body>
+    <header class="topbar"><span>AMU Cafeteria</span><span class="admin-label">Administration</span></header>
+    <main class="admin-page">
+        <header class="page-heading"><p class="eyebrow">Cafeteria operations</p><h1>Admin console</h1><p>Manage meals, accounts and cafeteria records.</p></header>
+        <p id="page-message" class="page-message" role="status" aria-live="polite" hidden></p>
+        <section class="view" aria-labelledby="menu-title">
+            <div class="section-heading"><div><p class="eyebrow">Plan the week</p><h2 id="menu-title">Menu</h2></div></div>
+            <article class="card section-card">
+                <div class="card-heading"><div><h3>Weekly menu</h3><p class="muted">Choose a day and meal to update its food. Each weekday has one entry per meal.</p></div></div>
+                <form id="weekly-menu-form" class="form-grid" novalidate>
+                    <div class="field"><label for="weekly-day">Weekday</label><select id="weekly-day" name="day" required></select></div>
+                    <div class="field"><label for="weekly-meal">Meal</label><select id="weekly-meal" name="mealTypeId" required></select></div>
+                    <div class="field field-wide"><label for="weekly-food">Food</label><input id="weekly-food" name="food" type="text" maxlength="160" required></div>
+                    <p id="weekly-menu-error" class="form-error" role="alert" aria-live="assertive"></p>
+                    <button class="button" type="submit">Save menu entry</button>
+                </form>
+                <div id="weekly-menu-list" class="weekly-menu-list" aria-live="polite"></div>
+            </article>
+            <article class="card section-card">
+                <div class="card-heading"><div><h3>Temporary menu change</h3><p class="muted">One change can be set for each date and meal.</p></div></div>
+                <form id="menu-change-form" class="form-grid" novalidate>
+                    <div class="field"><label for="change-date">Date</label><input id="change-date" name="date" type="date" required></div>
+                    <div class="field"><label for="change-meal">Meal</label><select id="change-meal" name="mealTypeId" required></select></div>
+                    <div class="field field-wide"><label for="change-food">Food</label><input id="change-food" name="food" type="text" maxlength="160" required></div>
+                    <p id="menu-change-error" class="form-error" role="alert" aria-live="assertive"></p>
+                    <button class="button" type="submit">Add temporary change</button>
+                </form>
+                <div id="menu-changes-list" class="change-list" aria-live="polite"></div>
+                <p id="no-menu-changes" class="muted empty-note" hidden>No temporary changes have been added.</p>
+            </article>
+        </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Admin sections">
+        <a class="nav-button" href="admin-dashboard.html"><span class="nav-icon" aria-hidden="true">▦</span><span>Dashboard</span></a>
+        <a class="nav-button is-active" href="admin-menu.html" aria-current="page"><span class="nav-icon" aria-hidden="true">▤</span><span>Menu</span></a>
+        <a class="nav-button" href="admin-accounts.html"><span class="nav-icon" aria-hidden="true">♙</span><span>Accounts</span></a>
+        <a class="nav-button" href="admin-records.html"><span class="nav-icon" aria-hidden="true">⚙</span><span>Records &amp; Settings</span></a>
+    </nav>
+    <script src="../static/js/admin-data.js"></script>
+    <script src="../static/js/admin-menu.js"></script>
+</body>
+</html>
