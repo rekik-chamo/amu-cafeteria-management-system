@@ -1,32 +1,51 @@
-{% load static %}
+
 <!doctype html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Today’s menu | AMU Cafeteria</title>
-    <link rel="stylesheet" href="{% static 'css/menu.css' %}">
+    <title>Today's menu | AMU Cafeteria</title>
+    <link rel="stylesheet" href="../static/css/menu.css">
 </head>
 <body>
-    <header class="topbar">AMU Cafeteria</header>
+    <header class="topbar"><span>AMU Cafeteria</span></header>
 
-    <main class="card">
-        <h1>Today’s menu</h1>
+    <main class="menu-page">
+        <header class="menu-heading">
+            <p class="eyebrow">Fresh from our kitchen</p>
+            <h1>Today's menu</h1>
+            <p class="menu-date" id="menu-date"></p>
+        </header>
 
-        <section class="meal">
-            <h2>Breakfast</h2>
-            <p>{{ breakfast|default:"Not posted yet" }}</p>
-        </section>
+        <section class="meal-list" aria-label="Meals for today">
+            <article class="meal-card" data-start="7" data-end="10">
+                <div class="meal-card-heading">
+                    <h2>Breakfast</h2>
+                    <span class="serving-badge" hidden>Serving now</span>
+                </div>
+                <p class="dish">Spiced omelette, fresh bread and seasonal fruit</p>
+                <p class="serving-time"><span aria-hidden="true">◷</span> Served 7:00–10:00</p>
+            </article>
 
-        <section class="meal">
-            <h2>Lunch</h2>
-            <p>{{ lunch|default:"Not posted yet" }}</p>
-        </section>
+            <article class="meal-card" data-start="12" data-end="15">
+                <div class="meal-card-heading">
+                    <h2>Lunch</h2>
+                    <span class="serving-badge" hidden>Serving now</span>
+                </div>
+                <p class="dish">Steamed rice, lentil curry and garden salad</p>
+                <p class="serving-time"><span aria-hidden="true">◷</span> Served 12:00–15:00</p>
+            </article>
 
-        <section class="meal">
-            <h2>Dinner</h2>
-            <p>{{ dinner|default:"Not posted yet" }}</p>
+            <article class="meal-card" data-start="18" data-end="21">
+                <div class="meal-card-heading">
+                    <h2>Dinner</h2>
+                    <span class="serving-badge" hidden>Serving now</span>
+                </div>
+                <p class="dish">Herbed chicken, roasted vegetables and flatbread</p>
+                <p class="serving-time"><span aria-hidden="true">◷</span> Served 18:00–21:00</p>
+            </article>
         </section>
     </main>
+    <script src="../static/js/menu.js"></script>
 </body>
 </html>
