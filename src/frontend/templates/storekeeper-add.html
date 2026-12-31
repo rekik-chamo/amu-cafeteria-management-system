@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0F3427">
+    <title>Add item | AMU Cafeteria</title>
+    <link rel="stylesheet" href="../static/css/storekeeper.css">
+</head>
+<body>
+    <header class="topbar"><span>AMU Cafeteria</span></header>
+    <main class="store-page">
+        <header class="page-heading"><p class="eyebrow">Stock room</p><h1>Store keeper</h1><p>Keep supplies moving and today’s stock up to date.</p></header>
+        <p id="page-message" class="page-message" role="status" aria-live="polite" hidden></p>
+        <section class="view" aria-labelledby="add-title">
+            <div class="section-heading"><div><p class="eyebrow">Start your inventory</p><h2 id="add-title">Add item</h2></div></div>
+            <form id="add-item-form" name="inventoryItem" class="card form-card" novalidate>
+                <div class="field"><label for="item-name">Item name</label><input id="item-name" name="name" type="text" autocomplete="off" required maxlength="80" aria-describedby="add-error"></div>
+                <div class="field"><label for="item-unit">Unit</label><input id="item-unit" name="unit" type="text" placeholder="e.g. kg, bags, bottles" autocomplete="off" required maxlength="30" aria-describedby="add-error"></div>
+                <div class="field"><label for="low-stock-level">Low-stock level</label><input id="low-stock-level" name="lowStockLevel" type="number" min="0" step="0.01" inputmode="decimal" value="5" required aria-describedby="low-stock-hint add-error"><small id="low-stock-hint">Show a low-stock badge when remaining stock reaches this amount.</small></div>
+                <div class="field"><label for="opening-quantity">Opening quantity</label><input id="opening-quantity" name="openingQuantity" type="number" min="0" step="0.01" inputmode="decimal" value="0" required aria-describedby="opening-hint add-error"><small id="opening-hint">Opening stock above zero is recorded as received.</small></div>
+                <p id="add-error" class="form-error" role="alert" aria-live="assertive"></p>
+                <button class="button" type="submit">Add item</button>
+            </form>
+        </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Store keeper sections">
+        <a class="nav-button" href="storekeeper-items.html"><span class="nav-icon" aria-hidden="true">▤</span><span>Items</span></a>
+        <a class="nav-button is-active" href="storekeeper-add.html" aria-current="page"><span class="nav-icon" aria-hidden="true">＋</span><span>Add item</span></a>
+        <a class="nav-button" href="storekeeper-checkout.html"><span class="nav-icon" aria-hidden="true">↗</span><span>Daily check-out</span></a>
+    </nav>
+    <script src="../static/js/storekeeper-data.js"></script>
+    <script src="../static/js/storekeeper-add.js"></script>
+</body>
+</html>
