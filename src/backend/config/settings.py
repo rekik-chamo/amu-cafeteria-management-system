@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     'students',
     'cafeteria',
     'meals',
+    "inventory",
 ]
 
 MIDDLEWARE = [
